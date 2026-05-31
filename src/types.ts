@@ -19,9 +19,10 @@ export const PROJECTS: Project[] = [
     tech: "React",
   },
   {
-    name: "Weather Dashboard",
-    description: "Real-time weather data visualization using OpenWeather API.",
-    url: "https://github.com/earamosb8/react-weather",
+    name: "React Search Movies App",
+    description:
+      "Movie search app built with React and the OMDB API. Search any title and explore details in real time.",
+    url: "https://earamosb8.github.io/ReactjsSearchMovies/",
     tech: "React",
   },
   {
@@ -45,7 +46,7 @@ export const SKILLS: Skill[] = [
   { name: "Angular", category: "Frontend" },
   { name: "TypeScript", category: "Languages" },
   { name: "JavaScript", category: "Languages" },
-  { name: "Tailwind CSS", category: "Design" },
+  { name: "Bootstrap", category: "Design" },
   { name: "Java", category: "Backend" },
   { name: "SQL / PlSQL", category: "Backend" },
   { name: "Git", category: "Tools" }

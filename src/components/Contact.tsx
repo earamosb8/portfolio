@@ -2,10 +2,22 @@ import { motion } from 'motion/react';
 
 export default function Contact() {
   const links = [
-    { label: 'GITHUB', url: 'https://github.com/earamosb8', value: 'earamosb8' },
-    { label: 'LINKEDIN', url: 'https://www.linkedin.com/in/earamosb8/', value: 'earamosb8' },
-    { label: 'EMAIL', url: 'mailto:earamosb8@gmail.com', value: 'earamosb8@gmail.com' },
-    { label: 'TEL', url: 'tel:+573113629316', value: '+57 3113629316' },
+    {
+      label: "GITHUB",
+      url: "https://github.com/earamosb8",
+      value: "https://github.com/earamosb8/",
+    },
+    {
+      label: "LINKEDIN",
+      url: "https://www.linkedin.com/in/earamosb8/",
+      value: "https://www.linkedin.com/in/earamosb8/",
+    },
+    {
+      label: "EMAIL",
+      url: "mailto:earamosb8@gmail.com",
+      value: "earamosb8@gmail.com",
+    },
+    { label: "TEL", url: "tel:+573113629316", value: "+57 3113629316" },
   ];
 
   return (
